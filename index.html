@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Txoo UI</title>
+
+  <style>
+
+    body{
+      margin:0;
+      height:100vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      background:black;
+
+      font-family:Arial;
+    }
+
+    .card{
+      width:300px;
+
+      padding:30px;
+
+      background:#111;
+
+      border-radius:20px;
+
+      text-align:center;
+
+      color:white;
+
+      box-shadow:0 0 30px cyan;
+    }
+
+    h1{
+      color:cyan;
+    }
+
+    button{
+      padding:10px 25px;
+
+      border:none;
+
+      border-radius:10px;
+
+      background:cyan;
+
+      font-weight:bold;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>Txoo UI</h1>
+
+    <p>My First Website</p>
+
+    <button onclick="changeText()">pencet anjirr</button>
+
+  </div>
+
+<script>
+
+function changeText(){
+
+  let count = 0;
+
+  let title =
+  document.querySelector("h1");
+
+  let text =
+  document.querySelector("p");
+
+  let button =
+  document.querySelector("button");
+
+  title.innerHTML =
+  "ACCESS GRANTED";
+
+  document.body.style.background =
+  "#001a1a";
+
+  button.disabled = true;
+
+  let interval =
+  setInterval(function(){
+
+    count++;
+
+    button.innerHTML =
+    "LOADING " + count + "%";
+
+    if(count >= 100){
+
+      clearInterval(interval);
+
+      button.innerHTML =
+      "CONNECTED";
+
+      button.style.background =
+      "lime";
+
+      text.innerHTML =
+      "Cyber System Online";
+
+    }
+
+  },40);
+
+}
+
+</script>
+
+</body>
+
+</html>
